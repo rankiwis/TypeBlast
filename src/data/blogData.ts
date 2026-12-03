@@ -394,6 +394,20 @@ export const BLOG_POSTS: BlogPost[] = [
           </p>
         </a>
 
+        <!-- Cluster Card 2b: Typing Tutor Software -->
+        <a href="/blog/best-typing-tutor-software/" class="p-5 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-cyan-500/50 transition-all group block shadow-lg hover:-translate-y-0.5">
+          <div class="flex items-center justify-between text-xs text-cyan-400 font-mono mb-2">
+            <span>TOOLS & SOFTWARE</span>
+            <span class="text-slate-500 group-hover:text-cyan-400 transition-colors">10 min read →</span>
+          </div>
+          <h3 class="text-base font-bold text-white group-hover:text-cyan-300 transition-colors mb-1.5">
+            Best Typing Tutor Software in 2026: 9 Tools Compared
+          </h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Compare TypingClub, Typing.com, Keybr, Typesy, TypingMaster and more on price, platforms and free limits.
+          </p>
+        </a>
+
         <!-- Cluster Card 3 -->
         <a href="/blog/ergonomics-and-wrist-health-for-typists/" class="p-5 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-cyan-500/50 transition-all group block shadow-lg hover:-translate-y-0.5">
           <div class="flex items-center justify-between text-xs text-cyan-400 font-mono mb-2">
@@ -2370,7 +2384,7 @@ export const BLOG_POSTS: BlogPost[] = [
       </p>
 
       <p>
-        Start with our <a href="https://www.typeblast.com/blog/home-row-finger-placement-mastery/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">home row finger placement guide</a>, then follow the <a href="https://www.typeblast.com/touch-typing/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">TypeBlast touch typing course</a> for guided lessons. Ready to go faster? Read how to <a href="https://www.typeblast.com/blog/how-to-type-100-wpm-touch-typing-guide/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">reach 100+ WPM with touch typing</a>.
+        Start with our <a href="https://www.typeblast.com/blog/home-row-finger-placement-mastery/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">home row finger placement guide</a>, then follow the <a href="https://www.typeblast.com/touch-typing/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">TypeBlast touch typing course</a> for guided lessons. Ready to go faster? Read how to <a href="https://www.typeblast.com/blog/how-to-type-100-wpm-touch-typing-guide/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">reach 100+ WPM with touch typing</a>. Need software to practice with? Compare the <a href="/blog/best-typing-tutor-software/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">best typing tutor software</a> by price and platform.
       </p>
 
       <h2>Two Finger Typing: Slower, but Not Always by Much</h2>
@@ -3404,6 +3418,330 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <p>
         Test your typing, then work through the plan above. Begin with the <a href="/typing-test/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">TypeBlast typing test</a> and see where you stand today.
+      </p>
+    `,
+  },
+  {
+    id: "post-best-typing-tutor-software",
+    slug: "best-typing-tutor-software",
+    title: "Best Typing Tutor Software in 2026: 9 Tools Compared Honestly",
+    metaTitle: "Best Typing Tutor Software in 2026: 9 Tools Compared",
+    metaDescription: "Compare the best typing tutor software for 2026. Prices, platforms, free limits and who each tool suits, checked on official sites in December 2026.",
+    excerpt: "The right typing tutor depends on your stage: learning the keys, building speed, or proving your score. Compare 9 tools on price, platforms and free limits.",
+    category: "Typing Practice",
+    author: AUTHORS.marcus,
+    publishedDate: "2026-12-04",
+    updatedDate: "2026-12-04",
+    featuredImage: "https://images.unsplash.com/photo-1508780709619-79562169bc64?auto=format&fit=crop&w=1600&q=80",
+    imageAlt: "Person using a laptop on a wooden desk for typing practice",
+    imageCredit: "Photo by Kaitlyn Baker on Unsplash (Unsplash License)",
+    readingTime: "10 min read",
+    tags: ["Typing Practice", "Typing Tutor Software", "Touch Typing", "Typing Lessons", "Tool Reviews"],
+    featured: false,
+    schemaType: "Article",
+    content: `
+      <p>
+        Most "best typing tutor" lists rank tools as if everyone needs the same thing. They don't. A ten-year-old learning the home row, an adult fixing a two-finger habit, and a job seeker who needs a 50 WPM score all need different software.
+      </p>
+
+      <p>
+        This guide compares the best typing tutor software in 2026 by what you actually need right now. We checked every price, platform and free limit below on each tool's official website in December 2026. We also show where TypeBlast fits, and where it doesn't.
+      </p>
+
+      <h2>What is the best typing tutor software?</h2>
+
+      <p>
+        <strong>The best typing tutor software for most beginners is TypingClub or Typing.com, since both teach touch typing step by step for free. Keybr suits adults who want adaptive practice. Typesy suits families who want a paid course with video lessons. TypingMaster suits Windows users who want a one-time purchase.</strong>
+      </p>
+
+      <p>
+        No single tool wins every category. The quick table below shows the trade-offs, and the reviews after it explain each pick.
+      </p>
+
+      <h2>Typing tutor software compared: quick table</h2>
+
+      <div class="my-6 overflow-x-auto rounded-xl border border-slate-800 bg-slate-900/60 shadow-lg">
+        <table class="w-full text-left text-xs sm:text-sm text-slate-300">
+          <thead class="bg-slate-900 text-slate-100 font-bold border-b border-slate-800 uppercase tracking-wider text-[11px]">
+            <tr>
+              <th class="p-3.5 sm:p-4">Tool</th>
+              <th class="p-3.5 sm:p-4">Best for</th>
+              <th class="p-3.5 sm:p-4">Price</th>
+              <th class="p-3.5 sm:p-4">Platform</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800/60">
+            <tr class="hover:bg-slate-800/40 transition-colors">
+              <td class="p-3.5 sm:p-4 font-semibold text-white">TypingClub</td>
+              <td class="p-3.5 sm:p-4">Free structured course</td>
+              <td class="p-3.5 sm:p-4 text-cyan-400 font-mono font-bold">Free; paid School Edition</td>
+              <td class="p-3.5 sm:p-4">Browser</td>
+            </tr>
+            <tr class="hover:bg-slate-800/40 transition-colors">
+              <td class="p-3.5 sm:p-4 font-semibold text-white">Typing.com</td>
+              <td class="p-3.5 sm:p-4">Free classroom use</td>
+              <td class="p-3.5 sm:p-4 text-cyan-400 font-mono font-bold">Free</td>
+              <td class="p-3.5 sm:p-4">Browser</td>
+            </tr>
+            <tr class="hover:bg-slate-800/40 transition-colors">
+              <td class="p-3.5 sm:p-4 font-semibold text-white">Keybr</td>
+              <td class="p-3.5 sm:p-4">Adaptive practice</td>
+              <td class="p-3.5 sm:p-4 text-cyan-400 font-mono font-bold">Free; $10 one-time, no ads</td>
+              <td class="p-3.5 sm:p-4">Browser</td>
+            </tr>
+            <tr class="hover:bg-slate-800/40 transition-colors">
+              <td class="p-3.5 sm:p-4 font-semibold text-white">Ratatype</td>
+              <td class="p-3.5 sm:p-4">Short daily lessons</td>
+              <td class="p-3.5 sm:p-4 text-cyan-400 font-mono font-bold">Free (10 exercises a day); paid upgrade</td>
+              <td class="p-3.5 sm:p-4">Browser</td>
+            </tr>
+            <tr class="hover:bg-slate-800/40 transition-colors">
+              <td class="p-3.5 sm:p-4 font-semibold text-white">Typesy</td>
+              <td class="p-3.5 sm:p-4">Families, video lessons</td>
+              <td class="p-3.5 sm:p-4 text-cyan-400 font-mono font-bold">$7/mo yearly or $11/mo</td>
+              <td class="p-3.5 sm:p-4">Multi-device, cloud sync</td>
+            </tr>
+            <tr class="hover:bg-slate-800/40 transition-colors">
+              <td class="p-3.5 sm:p-4 font-semibold text-white">TypingMaster 12</td>
+              <td class="p-3.5 sm:p-4">Offline, one-time purchase</td>
+              <td class="p-3.5 sm:p-4 text-cyan-400 font-mono font-bold">$19.90 or $29.90 lifetime</td>
+              <td class="p-3.5 sm:p-4">Windows, Linux</td>
+            </tr>
+            <tr class="hover:bg-slate-800/40 transition-colors">
+              <td class="p-3.5 sm:p-4 font-semibold text-white">Monkeytype</td>
+              <td class="p-3.5 sm:p-4">Custom speed practice</td>
+              <td class="p-3.5 sm:p-4 text-cyan-400 font-mono font-bold">Free</td>
+              <td class="p-3.5 sm:p-4">Browser</td>
+            </tr>
+            <tr class="hover:bg-slate-800/40 transition-colors">
+              <td class="p-3.5 sm:p-4 font-semibold text-white">Nitro Type</td>
+              <td class="p-3.5 sm:p-4">Racing games for kids</td>
+              <td class="p-3.5 sm:p-4 text-cyan-400 font-mono font-bold">Free</td>
+              <td class="p-3.5 sm:p-4">Browser</td>
+            </tr>
+            <tr class="hover:bg-slate-800/40 transition-colors">
+              <td class="p-3.5 sm:p-4 font-semibold text-white">TypeBlast</td>
+              <td class="p-3.5 sm:p-4">Testing and proving speed</td>
+              <td class="p-3.5 sm:p-4 text-cyan-400 font-mono font-bold">Free; Pro $4.99/mo</td>
+              <td class="p-3.5 sm:p-4">Browser</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        Prices change often. We checked them on each official site in December 2026, so confirm the current price before you buy.
+      </p>
+
+      <h2>How we compared these tools</h2>
+
+      <p>
+        We looked at the same five things for every tool:
+      </p>
+
+      <ul class="list-disc pl-5 space-y-2 text-slate-300 my-4">
+        <li><strong>Teaching method:</strong> a step-by-step course, adaptive drills, or plain tests</li>
+        <li><strong>Real cost:</strong> what the free version limits, and what paying adds</li>
+        <li><strong>Platforms:</strong> browser, Windows, Mac, Linux, or offline</li>
+        <li><strong>Audience:</strong> kids, adults, classrooms, or job seekers</li>
+        <li><strong>Proof of progress:</strong> stats, reports, or a certificate</li>
+      </ul>
+
+      <p>
+        We used official product and pricing pages for every fact. We did not accept payment from any company on this list. TypeBlast is our own product, so we flag its limits as clearly as everyone else's.
+      </p>
+
+      <h2>Pick your typing tutor by stage, not by ranking</h2>
+
+      <p>
+        <strong>Typing skill grows in three stages. First you learn where every key sits. Next you build speed through steady practice. Last you prove your speed with a timed test. Each stage needs a different kind of typing software, and most people switch tools as they move up.</strong>
+      </p>
+
+      <h3>Stage 1: Learn the keys</h3>
+      <p>
+        Beginners need a guided course that starts at the home row and adds a few keys at a time. TypingClub, Typing.com, Typesy and TypingMaster all do this well. Our <a href="/blog/home-row-finger-placement-mastery/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">home row finger placement guide</a> explains why this first step matters so much.
+      </p>
+
+      <h3>Stage 2: Build speed and accuracy</h3>
+      <p>
+        Once you can type without looking, practice volume matters more than lessons. Keybr targets the letters you miss. Monkeytype lets you drill custom text. Short daily tests also show whether practice is working.
+      </p>
+
+      <h3>Stage 3: Prove your speed</h3>
+      <p>
+        Job seekers and students often need a score they can share. A timed test with clear WPM and accuracy results, plus a certificate, does that job. TypeBlast and Ratatype both focus on this stage.
+      </p>
+
+      <h2>The 9 best typing tutor programs, reviewed</h2>
+
+      <h3>1. TypingClub: best free structured course</h3>
+      <p>
+        TypingClub gives individuals a full step-by-step typing course for free in the browser. Lessons start at the home row and build slowly, with stars and progress tracking along the way. Schools can buy a paid School Edition, which comes with a 60-day free trial according to its help center.
+      </p>
+      <ul class="list-disc pl-5 space-y-2 text-slate-300 my-4">
+        <li><strong>What works:</strong> a long, clear course at no cost for home learners</li>
+        <li><strong>Watch out for:</strong> the bright, playful design suits kids more than adults</li>
+      </ul>
+
+      <h3>2. Typing.com: best free option for classrooms</h3>
+      <p>
+        Typing.com calls itself a free typing program, and its teacher portal is free too. Teachers get unlimited students, classes and schools, plus timed tests, custom lessons and progress reports. Its curriculum goes beyond keyboarding into digital citizenship, coding and AI literacy units.
+      </p>
+      <ul class="list-disc pl-5 space-y-2 text-slate-300 my-4">
+        <li><strong>What works:</strong> strong free class tools with no student cap</li>
+        <li><strong>Watch out for:</strong> the K to 12 focus can feel young for adult learners</li>
+      </ul>
+
+      <h3>3. Keybr: best adaptive practice for adults</h3>
+      <p>
+        Keybr builds practice text around the letters you find hardest. It starts with a small set of keys and unlocks new ones as your speed and accuracy improve. The trainer is free, and a $10 one-time payment removes ads and trackers for life.
+      </p>
+      <ul class="list-disc pl-5 space-y-2 text-slate-300 my-4">
+        <li><strong>What works:</strong> smart drills that fix weak keys fast</li>
+        <li><strong>Watch out for:</strong> the made-up practice words feel odd at first, and you get no guided course</li>
+      </ul>
+
+      <h3>4. Ratatype: best for short daily sessions</h3>
+      <p>
+        Ratatype offers a free typing test you can take as often as you like, plus up to 10 typing exercises a day. A paid upgrade removes that daily limit and the ads. The site also promotes typing certificates you can share with employers.
+      </p>
+      <ul class="list-disc pl-5 space-y-2 text-slate-300 my-4">
+        <li><strong>What works:</strong> a simple course and a test in one place</li>
+        <li><strong>Watch out for:</strong> the 10-exercise cap slows down long practice sessions</li>
+      </ul>
+
+      <h3>5. Typesy: best paid course for families</h3>
+      <p>
+        Typesy costs $7 a month billed yearly ($84) or $11 month to month, after a 7-day free trial. One subscription covers up to 5 users and installs on many devices. It teaches with video lessons, exercises and games, which suits homeschool families.
+      </p>
+      <ul class="list-disc pl-5 space-y-2 text-slate-300 my-4">
+        <li><strong>What works:</strong> the deepest paid course here, shared across a household</li>
+        <li><strong>Watch out for:</strong> no free plan and no one-time purchase</li>
+      </ul>
+
+      <h3>6. TypingMaster 12: best one-time purchase for Windows</h3>
+      <p>
+        TypingMaster 12 is a desktop typing tutor for Windows and Linux with over 10 hours of training. The Standard license costs $19.90 and Premium costs $29.90, both as lifetime one-time payments, and a 7-day free trial comes first. The company says it has no Mac version yet.
+      </p>
+      <ul class="list-disc pl-5 space-y-2 text-slate-300 my-4">
+        <li><strong>What works:</strong> works offline, with no subscription</li>
+        <li><strong>Watch out for:</strong> no Mac or Chromebook support</li>
+      </ul>
+
+      <h3>7. Monkeytype: best for custom speed drills</h3>
+      <p>
+        Monkeytype is a free, open-source typing test with a clean, minimal screen. You can choose word lists, quotes, time limits and many other settings. It suits typists who already touch type and want focused speed work.
+      </p>
+      <ul class="list-disc pl-5 space-y-2 text-slate-300 my-4">
+        <li><strong>What works:</strong> huge control over practice text and test length</li>
+        <li><strong>Watch out for:</strong> it tests speed but does not teach the keys</li>
+      </ul>
+
+      <h3>8. Nitro Type: best typing game for kids</h3>
+      <p>
+        Nitro Type turns typing practice into car races against other players. Kids type passages to move their car, which makes repetition feel like play. It works best as a reward after lessons, not as a first teacher.
+      </p>
+      <ul class="list-disc pl-5 space-y-2 text-slate-300 my-4">
+        <li><strong>What works:</strong> high motivation for young learners</li>
+        <li><strong>Watch out for:</strong> racing rewards speed, so kids may rush and pick up bad habits</li>
+      </ul>
+      <p>
+        For more ways to keep kids practicing, read our guide to <a href="/blog/gamified-typing-for-kids-and-students/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">gamified typing for kids and students</a>.
+      </p>
+
+      <h3>9. TypeBlast: best for testing and proving your speed</h3>
+      <p>
+        TypeBlast focuses on stage 3. The free plan includes standard 15, 30 and 60 second typing tests, an arcade game and global leaderboards. TypeBlast Pro costs $4.99 a month and adds an AI typing coach, verified certificates and code typing modes. A Schools plan costs $29 a month for up to 50 students.
+      </p>
+      <ul class="list-disc pl-5 space-y-2 text-slate-300 my-4">
+        <li><strong>What works:</strong> fast, clear tests with error details, plus an <a href="/aicoach/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">AI coach</a> that builds drills from your mistakes</li>
+        <li><strong>Watch out for:</strong> our <a href="/lessons/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">starter lessons</a> cover the home row, top row and numbers only, so true beginners should pair TypeBlast with a full course</li>
+      </ul>
+      <p>
+        See the full plan details on the <a href="/pricing/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">TypeBlast pricing page</a>.
+      </p>
+
+      <h2>Free vs paid typing tutor software: what does money buy?</h2>
+
+      <p>
+        <strong>Free typing tutors teach the same core skill as paid ones. Money mostly buys extras: no ads, no daily limits, offline access, video lessons, family accounts, or verified certificates. Most learners can reach 40 to 60 WPM using only free tools, then pay for one specific feature they miss.</strong>
+      </p>
+
+      <p>
+        Here is how the paid features stack up:
+      </p>
+
+      <ul class="list-disc pl-5 space-y-2 text-slate-300 my-4">
+        <li><strong>No ads:</strong> Keybr charges $10 once. Ratatype also sells an ad-free upgrade.</li>
+        <li><strong>Offline use:</strong> TypingMaster runs on your computer for a one-time fee.</li>
+        <li><strong>Video teaching:</strong> Typesy leads here, on a subscription.</li>
+        <li><strong>Proof for employers:</strong> certificates from TypeBlast Pro or Ratatype.</li>
+        <li><strong>Personal feedback:</strong> AI drills from TypeBlast Pro, or adaptive drills from Keybr.</li>
+      </ul>
+
+      <p>
+        A smart path costs little. Learn the keys on a free course, practice on a free adaptive tool, then pay only for the proof or feedback you need.
+      </p>
+
+      <h2>How to choose the right typing tutor</h2>
+
+      <p>
+        Answer these five questions, and the right tool usually becomes obvious:
+      </p>
+
+      <ol class="list-decimal pl-5 space-y-2 text-slate-300 my-4">
+        <li><strong>Can you type without looking yet?</strong> No means start with a structured course such as TypingClub or Typing.com.</li>
+        <li><strong>Who is learning?</strong> Kids do well with TypingClub and Nitro Type. Adults often prefer Keybr or Typesy.</li>
+        <li><strong>Do you need offline access?</strong> TypingMaster is the clear pick on Windows.</li>
+        <li><strong>Do you need proof of speed?</strong> Choose a tool with timed tests and certificates.</li>
+        <li><strong>What is your budget?</strong> Free tools cover most needs. Pay only for a feature you will use every week.</li>
+      </ol>
+
+      <p>
+        Technique matters as much as software. Our guide to <a href="/blog/typing-techniques-compared/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">typing techniques compared</a> helps you decide whether full touch typing is right for you.
+      </p>
+
+      <h2>How long does it take to see results?</h2>
+
+      <p>
+        Most beginners learn the full keyboard in a few weeks of short daily lessons. Speed gains take longer. Fifteen to twenty minutes of focused practice a day beats one long weekend session, because muscle memory builds through repetition.
+      </p>
+
+      <p>
+        Test yourself once a week, not every day. Weekly tests show the real trend and keep one bad session from killing your motivation. Our complete <a href="/blog/improve-typing-speed-guide/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">guide to improving your typing speed</a> lays out a full practice routine.
+      </p>
+
+      <h2>Frequently asked questions</h2>
+
+      <h3>What is the best free typing tutor?</h3>
+      <p>
+        TypingClub and Typing.com are the best free typing tutors for beginners. Both teach touch typing step by step in the browser at no cost. Keybr is the best free choice for adults who already know the basics.
+      </p>
+
+      <h3>Is typing tutor software worth paying for?</h3>
+      <p>
+        Sometimes. Free tools teach the core skill well. A paid plan makes sense for offline use, video lessons, family accounts, ad-free practice, or a verified certificate for job applications.
+      </p>
+
+      <h3>Which typing tutor works on a Mac?</h3>
+      <p>
+        Browser-based tutors such as TypingClub, Typing.com, Keybr and TypeBlast work on a Mac. Typesy also supports Mac. TypingMaster 12 does not have a Mac version.
+      </p>
+
+      <h3>What is the best typing software for kids?</h3>
+      <p>
+        TypingClub suits most kids, thanks to its short, game-like lessons. Nitro Type adds racing fun once they know the keys. Parents can also try the <a href="/kids/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">TypeBlast kids typing page</a> for short practice rounds.
+      </p>
+
+      <h3>Can typing software get me a typing certificate?</h3>
+      <p>
+        Yes. Some tools issue certificates after a timed test. Read our guide to <a href="/blog/typing-tests-and-certificates-guide/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">typing tests and certificates</a> to see what employers accept.
+      </p>
+
+      <h2>Find out where you stand</h2>
+
+      <p>
+        Any tutor works better once you know your starting point. Take a free one-minute <a href="/typing-test/" class="text-cyan-400 font-semibold underline hover:text-cyan-300">TypeBlast typing test</a>, note your WPM and accuracy, then pick the tool that fits your stage.
       </p>
     `,
   },
